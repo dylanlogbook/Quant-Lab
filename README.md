@@ -11,4 +11,5 @@ Personal learning lab and code portfolio for **Quantitative Trading & Quantitati
 
 ## Structure
 - `week01/day01/` — Day 1: Expected Value, Breakeven Win Rate, and first Python expectancy calculator (`day01_expectancy.py`)
+- `week01/day02/` — Day 2: Conditional Probability (Bayes), `if/elif/else`, Python functions (`def`), and anti-silent-bug trade filter (`day02_trade_filter.py`, `day02_breakeven.py`)
 - `study_log.md` — Active spaced-repetition schedule and error/misconception log

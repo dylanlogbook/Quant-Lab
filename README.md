@@ -10,6 +10,7 @@ Personal learning lab and code portfolio for **Quantitative Trading & Quantitati
 - **Phase 5:** Concurrency, Financial ML (leakage-free), Optimal Execution, & End-to-End Trading Suite
 
 ## Structure
+- `CURRICULUM.md` — Official 24-week curriculum (restart from Day 1): 5 phases, weekly sprints (W5–W24), and daily plan for Phase 1 (Day 1–28)
 - `week01/day01/` — Day 1: Expected Value, Breakeven Win Rate, and first Python expectancy calculator (`day01_expectancy.py`)
 - `week01/day02/` — Day 2: Conditional Probability (Bayes), `if/elif/else`, Python functions (`def`), and anti-silent-bug trade filter (`day02_trade_filter.py`, `day02_breakeven.py`)
 - `study_log.md` — Active spaced-repetition schedule and error/misconception log
